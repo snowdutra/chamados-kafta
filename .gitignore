@@ -1,0 +1,9 @@
+target/
+data/
+*.mv.db
+*.trace.db
+*.log
+.idea/
+.vscode/
+.DS_Store
+__pycache__/
